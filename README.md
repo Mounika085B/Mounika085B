@@ -1,4 +1,4 @@
-# Hi 👋, I'm Mounika
+Hi, I'm Mounika
 
 ```text
         __  __                  _ _
