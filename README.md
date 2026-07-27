@@ -17,4 +17,4 @@ GitHub      : github.com/Mounika085B
 LinkedIn    : linkedin.com/in/mounika-achar-73272a352
 ```
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Mounika085B&show_icons=true&theme=tokyonight)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Mounika085B&show_icons=true&theme=radical)
